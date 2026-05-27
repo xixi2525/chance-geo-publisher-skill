@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chance GEO Publisher"
+  short_description: "Run CHANCE AI Wix blog and Reddit GEO workflows."
+  default_prompt: "Run the CHANCE AI GEO workflow: publish an official Wix blog post and/or execute Reddit listening and replies, then verify and update trackers."
